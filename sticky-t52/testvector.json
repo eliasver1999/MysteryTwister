@@ -1,0 +1,26 @@
+{
+  "description": "Published example; the five relays remain in their initial states.",
+  "xor_wheels": [
+    "C",
+    "D",
+    "J",
+    "G",
+    "K"
+  ],
+  "start_positions": [
+    21,
+    50,
+    39,
+    14,
+    7
+  ],
+  "permutation": [
+    4,
+    1,
+    2,
+    3,
+    5
+  ],
+  "plaintext": "TO9BE9OR9NOT9TO9BE+N89THAT9IS9THE9QUESTION+C843",
+  "ciphertext": "9N+NPEL4QJBRCACVPDAD4/U4HP/8BQ83HLJDJSNL/9KDPS4"
+}

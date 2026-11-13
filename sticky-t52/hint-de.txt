@@ -1,0 +1,4 @@
+Tipp
+
+Betrachte die fünf Bitspuren getrennt. In Baudot-codierten Texten müssen
+die Bits einer Spur nicht gleich häufig 0 und 1 sein.

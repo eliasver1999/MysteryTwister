@@ -1,0 +1,4 @@
+Hint
+
+Look at the five bit streams separately. In Baudot text, the bits in a
+stream need not be equally likely to be 0 or 1.
