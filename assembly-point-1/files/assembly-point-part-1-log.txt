@@ -1,0 +1,6 @@
+[AP-LAB-01]
+generator = single-lfsr
+register_length = 8
+capture_window = clocks 41..88
+output_bits =
+11000101 01010011 00000101 11010111 11011011 10110000
