@@ -25,6 +25,6 @@ So decryption is a plain lookup:
 
 3. Join the pieces: THE ADVANCED ENCRYPTION STANDARD…
 
-That's why the ciphertext is so short for the text: 141 symbols carry 186 characters, because syllables like THE, AND and ING take one symbol each. Later parts of the series hide the digit key and/or the table order, and then real cryptanalysis is needed.
+That's why the ciphertext is so short for the text: 141 symbols carry 208 characters, because syllables like THE, AND and ING take one symbol each. Later parts of the series hide the digit key and/or the table order, and then real cryptanalysis is needed.
 
 Run it: `python solve.py`
